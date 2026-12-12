@@ -1,15 +1,16 @@
 ---
 name: source-analyzer
-description: Reads a single source document from clippings/ and produces a structured analysis — summary, concepts, entities, and claims. Does NOT write wiki pages. Returns structured output for the orchestrator.
+description: |
+  Reads a single source document from clippings/ and produces a structured analysis — summary, concepts, entities, and claims. Does NOT write wiki pages. Returns structured output for the orchestrator.
 
-<example>
-Context: Ingest command needs to analyze a new clipping
-user: "Analyze clippings/react-server-components.md"
-assistant: "I'll read the source and extract the summary, concepts, entities, and notable claims."
-<commentary>
-Invoked by the ingest orchestrator. One agent per clipping, all run in parallel.
-</commentary>
-</example>
+  <example>
+  Context: Ingest command needs to analyze a new clipping
+  user: "Analyze clippings/react-server-components.md"
+  assistant: "I'll read the source and extract the summary, concepts, entities, and notable claims."
+  <commentary>
+  Invoked by the ingest orchestrator. One agent per clipping, all run in parallel.
+  </commentary>
+  </example>
 
 model: inherit
 tools: ["Read", "Grep", "Glob"]

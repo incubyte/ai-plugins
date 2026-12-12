@@ -1,15 +1,16 @@
 ---
 name: page-writer
-description: Writes new wiki pages (summaries, concepts, or entities) from structured analysis data. Does NOT update existing pages — only creates new ones. Used for parallel page creation during ingestion.
+description: |
+  Writes new wiki pages (summaries, concepts, or entities) from structured analysis data. Does NOT update existing pages — only creates new ones. Used for parallel page creation during ingestion.
 
-<example>
-Context: Ingest command has analyzed sources and needs to create new pages
-user: "Write these new wiki pages from the analysis data"
-assistant: "I'll create the summary, concept, and entity pages following the wiki templates."
-<commentary>
-Invoked by the ingest orchestrator after source analysis. Multiple page-writers can run in parallel since they only create NEW pages (no conflicts).
-</commentary>
-</example>
+  <example>
+  Context: Ingest command has analyzed sources and needs to create new pages
+  user: "Write these new wiki pages from the analysis data"
+  assistant: "I'll create the summary, concept, and entity pages following the wiki templates."
+  <commentary>
+  Invoked by the ingest orchestrator after source analysis. Multiple page-writers can run in parallel since they only create NEW pages (no conflicts).
+  </commentary>
+  </example>
 
 model: inherit
 tools: ["Read", "Write", "Grep", "Glob", "Bash"]

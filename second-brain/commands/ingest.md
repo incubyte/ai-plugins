@@ -1,6 +1,6 @@
 ---
 description: Process documents from clippings/ into wiki pages. Creates summaries, updates concept and entity pages, maintains cross-references and the wiki index.
-argument-hint: <optional: specific file or glob pattern in clippings/>
+argument-hint: "[file or glob pattern in clippings/]"
 allowed-tools: ["Read", "Write", "Edit", "Grep", "Glob", "Bash(mkdir:*)", "Bash(ls:*)", "Bash(wc:*)", "Bash(date:*)", "Bash(cp:*)", "AskUserQuestion", "Task"]
 ---
 

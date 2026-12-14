@@ -111,7 +111,10 @@ Add the marketplace once, then install the plugins you want:
 
 /plugin install bee@incubyte-plugins
 /plugin install learn@incubyte-plugins
+/plugin install second-brain@incubyte-plugins
 /plugin install discovery@incubyte-plugins
+/plugin install ccaf@incubyte-plugins
+/plugin install daily-brief@incubyte-plugins
 /plugin install incident-postmortem@incubyte-plugins
 /plugin install issue-triage@incubyte-plugins
 ```
